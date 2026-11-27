@@ -1,0 +1,12 @@
+{
+  "test_streak": {
+    "prefix": "test_streak",
+    "body": "test_streak(${1:outcomes})",
+    "description": "Test Streak \u00b7 Find the longest consecutive run of failures in test results encoded as zero for pass and one for failure."
+  },
+  "Import test_streak": {
+    "prefix": "use_test_streak",
+    "body": "use vendor::test_streak::test_streak;",
+    "description": "Import the installed Test Streak module"
+  }
+}

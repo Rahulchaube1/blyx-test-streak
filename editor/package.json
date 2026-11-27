@@ -1,0 +1,28 @@
+{
+  "name": "blyx-test-streak",
+  "displayName": "Test Streak for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Find the longest consecutive run of failures in test results encoded as zero for pass and one for failure.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/test_streak.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-test-streak.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
