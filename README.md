@@ -6,6 +6,9 @@ Find the longest consecutive run of failures in test results encoded as zero for
 
 Testing, documents and accessible interfaces · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-test-streak](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-test-streak.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-test-streak)
+
 ## Function
 
 ```blyx
